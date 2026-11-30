@@ -1,0 +1,191 @@
+%-------------------------
+% Resume in Latex (Jake's format, adapted)
+% Original author : Jake, License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Anurag Rajkumar Tiwari} \\ \vspace{1pt}
+    \small +91-9653235350 $|$ \href{mailto:anuragtiwari.dev1@gmail.com}{\underline{anuragtiwari.dev1@gmail.com}} $|$
+    \href{https://linkedin.com/in/anuragtiwari-dev}{\underline{linkedin.com/in/anuragtiwari-dev}} $|$
+    \href{https://github.com/anurag123-at}{\underline{github.com/anurag123-at}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Terna Engineering College, Mumbai University}{Navi Mumbai, MH}
+      {Bachelor of Engineering in Computer Science, Minor in Cyber Security -- CGPA 9.20/10}{Aug. 2023 -- May 2027}
+    \resumeSubheading
+      {Ramniranjan Jhunjhunwala College}{Vikhroli, MH}
+      {Higher Secondary (HSC), Science -- 85\%}{Mar. 2023}
+    \resumeSubheading
+      {Maharashtra State Board}{Maharashtra, India}
+      {Secondary School Certificate (SSC) -- 91\%}{2021}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Engineer Intern}{Oct. 2026 -- Present}
+      {CMS}{Ghansoli, Navi Mumbai}
+      \resumeItemListStart
+        \resumeItem{Annotated images and created labelled datasets for computer-vision model training}
+        \resumeItem{Trained a YOLO model to auto-annotate new data and wrote Python scripts to rename, sort and split labelled files, removing duplicates, empty files and unmatched labels}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Analytics Intern}{Jan. 2026 -- Feb. 2026}
+      {TechnoHacks Solutions}{Pune, MH}
+      \resumeItemListStart
+        \resumeItem{Cleaned and analysed datasets using Pandas, NumPy, Matplotlib and Seaborn}
+        \resumeItem{Practised networking diagnostics with Ping, Nmap and Wireshark during networking training}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Analytics Intern}{3 months}
+      {Imarticus Learning}{Remote}
+      \resumeItemListStart
+        \resumeItem{Cleaned, validated and analysed structured datasets using Python, Pandas, SQL and Power BI; built dashboards}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Python Trainee}{8 months}
+      {Smartbyte Education}{Remote}
+      \resumeItemListStart
+        \resumeItem{Completed hands-on training in core Python programming, problem solving and scripting}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Quiz Application} $|$ \emph{React, Node.js, Express, MongoDB, JWT, Postman}}{}
+          \resumeItemListStart
+            \resumeItem{Designed and tested REST APIs for authentication, quiz delivery, score tracking and result analysis}
+            \resumeItem{Optimised database queries and implemented secure login with JWT-based authorisation}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Educational Classes Website (Freelance)} $|$ \emph{Django, HTML, CSS}}{}
+          \resumeItemListStart
+            \resumeItem{Delivered, deployed and maintained a production-ready client website with server-side rendering, forms and an admin panel}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Web and API Test Automation Framework} $|$ \emph{Python, Playwright, Pytest, Postman, Swagger/OpenAPI, GitHub Actions}}{}
+          \resumeItemListStart
+            \resumeItem{Built a reusable OOP framework using the Page Object Model for end-to-end web tests and REST API validation}
+            \resumeItem{Generated API test collections from OpenAPI specs and ran the full suite automatically in CI}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{AI-Based Cloud Penetration Testing Framework} $|$ \emph{AWS EC2, Python, Nmap, Kali Linux}}{}
+          \resumeItemListStart
+            \resumeItem{Hosted a deliberately vulnerable web app on EC2 and tested it for SSRF and scanning issues, with IAM credential exposure checks}
+            \resumeItem{Generated automated reports with attack classification, risk scores, severity levels and remediation steps}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Development}{: Python, JavaScript (ES6+), SQL, Bash, React.js, Node.js, Express.js, Django, REST APIs, JWT, MongoDB, MySQL} \\
+     \textbf{Data and AI}{: Pandas, NumPy, Matplotlib, Seaborn, Power BI, YOLO, image annotation} \\
+     \textbf{Testing and Security}{: Pytest, Playwright, Postman, Swagger/OpenAPI, Selenium, JIRA, Test Case Design, Bug Reporting, Nmap, Wireshark, Burp Suite, OWASP ZAP, Nessus, Metasploit} \\
+     \textbf{Cloud and DevOps}{: AWS (EC2, Security Groups, IAM, S3), Docker, Git, GitHub, GitHub Actions, Linux, Windows} \\
+     \textbf{Networking}{: TCP/IP, IP addressing, Subnetting, CIDR, DHCP, DNS, OSI Model}
+    }}
+ \end{itemize}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+  \resumeItemListStart
+      \resumeItem{Full Stack Web Development (MERN): React, Node.js, Express, MongoDB}
+      \resumeItem{Networking Certification, TechnoHacks Solutions (2 months)}
+      \resumeItem{Version Control and API Development: Git, REST APIs}
+    \resumeItemListEnd
+
+\end{document}
